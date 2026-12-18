@@ -36,6 +36,52 @@ and automated testing frameworks.
 
 - [IRPB Technical Case Study](IRPB-Case-Study.pdf)
 
+### Software-Generated Demonstration Deliverable
+
+[View the Combined Incident Response Plan, Playbook Annex, and Standards Mapping Controls Annex](IRPB-Generated-Demonstration-Plan.pdf)
+
+This 23-page document is an authentic output of the
+PORT::ZERO Incident Response Plan Builder, generated using
+synthetic organizational data for software quality assurance
+and product demonstration.
+
+**Document version:** QA.1  
+**Effective date:** December 1, 2026  
+**Classification:** Authorized public demonstration of an original QA artifact
+
+The document demonstrates:
+
+- Incident response governance and operational planning
+- Organization-specific contact directories
+- RACI and incident severity matrices
+- Nine operational appendices
+- Incident response terminology and acronyms
+- Phishing response playbook
+- Ransomware response playbook
+- Cloud account compromise playbook
+- Standards Mapping Controls Annex
+- Ten NIST CSF 2.0 categories
+- Sixteen NIST SP 800-53 Rev. 5 controls
+- Authoritative source traceability
+- Document control and input integrity records
+
+### Demonstration Limitations
+
+This is an actual software-generated QA deliverable,
+not a promotional mockup or completed client engagement.
+
+The organizational information is synthetic. Approval
+metadata is for QA demonstration purposes only.
+
+The original PDF retains its internal-use classification
+and QA identifiers to preserve artifact authenticity.
+Public distribution is authorized for portfolio evaluation.
+
+This document does not represent an operationally approved
+incident response plan, independent security assessment,
+compliance certification, or verification of the currently
+deployed production version.
+
 ## Product Information
 
 - [PORT::ZERO Cyber Solutions](https://portzerocyber.com)
@@ -48,3 +94,4 @@ engineering accomplishments without disclosing proprietary
 source code or confidential information.
 
 See the repository [NOTICE](../../NOTICE.md).
+
