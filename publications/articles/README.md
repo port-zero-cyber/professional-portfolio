@@ -42,6 +42,23 @@ and defensive improvement.
 
 [Original LinkedIn Publication](https://www.linkedin.com/pulse/from-battlefield-cyberspace-reconnaissance-mindset-richard-kelly-7w7te/)
 
+## The PORT::ZERO Perspective
+
+Beyond my individual professional publications, I share
+cybersecurity insights through the official PORT::ZERO
+Cyber Solutions blog.
+
+Topics include cybersecurity readiness, emerging threats,
+risk management, incident response, security awareness,
+and organizational resilience.
+
+The objective is to translate complex cybersecurity
+concepts into practical, actionable guidance for
+individuals, business leaders, and security professionals.
+
+[Explore The PORT::ZERO Perspective](https://portzerocyber.com/port-zero-blog)
+
+
 ## Professional Competencies
 
 - Technical writing and communication
@@ -67,3 +84,4 @@ for professional portfolio evaluation and educational
 reference.
 
 See the repository [NOTICE](../../NOTICE.md).
+
