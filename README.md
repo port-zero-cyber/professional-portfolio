@@ -1,4 +1,4 @@
-﻿# Professional Technical Portfolio
+# Professional Technical Portfolio
 
 ## Richard (Rick) Kelly
 
@@ -162,9 +162,8 @@ technical education.
 
 ### Public Security Research Repositories
 
-- [Unquoted Service Paths](https://github.com/port-zero-cyber/unquoted-service-paths)
+- [Unquoted Service Paths - Security Assessment, Remediation and Cybersecurity Laboratory](https://github.com/port-zero-cyber/unquoted-service-paths)
 - [Password Mask Analyzer](https://github.com/port-zero-cyber/password-mask-analyzer)
-- [Unquoted Service Paths Lab Demonstration](https://github.com/port-zero-cyber/lab-demo-unquoted-service-paths)
 - [Cyber Prompts](https://github.com/port-zero-cyber/Cyber-Prompts)
 
 ## Cybersecurity Education

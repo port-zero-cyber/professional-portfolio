@@ -1,4 +1,4 @@
-﻿# Cyber Range and Security Research
+# Cyber Range and Security Research
 
 **Researcher:** Richard Kelly  
 **Organization:** PORT::ZERO Cyber Solutions, LLC  
@@ -50,11 +50,17 @@ include:
 
 ### Unquoted Service Paths
 
-PowerShell-based utilities developed to identify,
-assess, and remediate Windows service path
-misconfigurations and associated permission risks.
+A consolidated collection of Windows security assessment
+utilities, PowerShell remediation research, and original
+cybersecurity laboratory documentation.
 
-[View Repository](https://github.com/port-zero-cyber/unquoted-service-paths)
+The repository includes five toolkit scripts and
+educational laboratory resources. Known implementation
+limitations and remediation safety considerations are
+documented in the repository README.
+
+[View Consolidated Repository](https://github.com/port-zero-cyber/unquoted-service-paths)
+
 
 ### Password Mask Analyzer
 
@@ -63,14 +69,6 @@ patterns and identify commonly occurring password
 mask structures for authorized security assessments.
 
 [View Repository](https://github.com/port-zero-cyber/password-mask-analyzer)
-
-### Unquoted Service Paths Laboratory Demonstration
-
-Documented laboratory research examining Windows
-service configuration vulnerabilities, associated
-security implications, and remediation considerations.
-
-[View Repository](https://github.com/port-zero-cyber/lab-demo-unquoted-service-paths)
 
 ## Technical Education
 
