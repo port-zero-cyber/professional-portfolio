@@ -105,8 +105,9 @@ A business owner's educational guide addressing:
 - Domain reputation
 - Periodic DNS auditing
 
-Available through the official PORT::ZERO resource page
-to preserve its established distribution process.
+[View Original DNS and Email Security Checklist](10-Point-DNS-and-Email-Security-Checklist.pdf)
+
+Also available through the official PORT::ZERO website.
 
 [Access DNS and Email Security Checklist](https://portzerocyber.com/email-security)
 
@@ -133,3 +134,4 @@ content development. They do not constitute independent
 security assessments or compliance certification.
 
 See the repository [NOTICE](../../NOTICE.md).
+
