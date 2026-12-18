@@ -79,6 +79,60 @@ content are published through my YouTube channel.
 
 [View YouTube Channel](https://www.youtube.com/@PORTZERO-Rick-Kelly)
 
+## Educational Laboratory Documentation
+
+These original publications were developed by PORT::ZERO
+Cyber Solutions to support cybersecurity education,
+hands-on research, SOC analyst development, and detection
+engineering.
+
+### Zero-Dollar Virtual Cybersecurity Home Lab Master Field Manual
+
+A comprehensive laboratory deployment and educational
+reference covering:
+
+- Five-node virtual laboratory architecture
+- Virtualization and network configuration
+- Active Directory and enterprise identity services
+- Windows and Linux endpoint telemetry
+- Centralized Wazuh SIEM architecture
+- Defensive monitoring and detection engineering
+- Email header analysis and digital forensics
+- Controlled security investigation exercises
+- Laboratory snapshots and recovery procedures
+- Operational troubleshooting
+- Pre-exercise verification
+- SOC incident triage documentation
+
+[View Master Field Manual](Cyber-Lab-Master-Field-Manual.pdf)
+
+### Cyber Lab Quick-Reference Desk Card
+
+A condensed technical reference supporting laboratory
+operations, security monitoring, event correlation,
+investigation workflows, and troubleshooting.
+
+[View Quick-Reference Desk Card](Cyber-Lab-Quick-Reference-Desk-Card.pdf)
+
+### Educational Use and Attribution
+
+The laboratory architecture, fictional identities, example
+credentials, and intentionally vulnerable configurations
+are designed exclusively for controlled educational
+environments.
+
+These materials are not intended for production deployment
+or unauthorized security testing.
+
+The publications retain their original PORT::ZERO Cyber
+Solutions branding, GHI-CON attribution, copyright notices,
+and applicable educational distribution terms.
+
+These documents represent authentic educational publications
+and laboratory design documentation, rather than completed
+client engagements or independent security assessments.
+
+
 ## Research Ethics and Authorization
 
 Security testing and adversary emulation activities
@@ -95,3 +149,4 @@ Individual research repositories remain subject to
 their respective notices and licensing terms.
 
 See the repository [NOTICE](../../NOTICE.md).
+
