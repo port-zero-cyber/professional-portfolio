@@ -22,8 +22,8 @@ operational leadership, requirements engineering, secure
 software architecture, AI-assisted development, and
 structured software quality assurance.
 
-This portfolio contains 23 technical and educational PDF
-documents across eight published portfolio sections,
+This portfolio contains 34 technical and educational PDF
+documents across ten published portfolio sections,
 supported by public research repositories, commercial
 software products, and professional publications.
 
@@ -34,8 +34,10 @@ software products, and professional publications.
 | [Incident Response Plan Builder](featured-projects/incident-response-plan-builder) | 2 |
 | [Cyber Readiness Score](featured-projects/cyber-readiness-score) | 1 |
 | [SarcasticGPS](featured-projects/sarcasticgps) | 1 |
-| [Software Engineering and DevSecOps](software-engineering/devsecops) | 5 |
-| [Secure Application Architecture](software-engineering/secure-application-architecture) | 6 |
+| [PORT::ZERO - Software Engineering and DevSecOps](software-engineering/devsecops) | 5 |
+| [PORT::ZERO - Secure Application Architecture](software-engineering/secure-application-architecture) | 6 |
+| [Faulty Logic Labs - DevSecOps](software-engineering/faulty-logic-labs/devsecops) | 5 |
+| [Faulty Logic Labs - Secure Application Architecture](software-engineering/faulty-logic-labs/secure-application-architecture) | 6 |
 | [Cyber Range and Security Research](cybersecurity-research/cyber-range) | 2 |
 | [Cyber Goblin Framework and Educational Resources](educational-resources/cyber-goblin-framework) | 4 |
 | [Technical Articles and Publications](publications/articles) | 2 |
@@ -110,7 +112,7 @@ API integration, application safety, and regression testing.
 
 ---
 
-## Software Engineering and DevSecOps
+## PORT::ZERO - Software Engineering and DevSecOps
 
 My engineering methodology incorporates requirements-driven
 development, automated verification, security testing,
@@ -126,7 +128,7 @@ configuration management, and controlled release governance.
 - [Development and Release Workflow](software-engineering/devsecops/Development-and-Release-Workflow.pdf)
 - [Requirements Traceability](software-engineering/devsecops/Requirements-Traceability.pdf)
 
-## Secure Application Architecture
+## PORT::ZERO - Secure Application Architecture
 
 Security engineering capabilities include authentication,
 authorization, trust-domain separation, privacy-by-design,
@@ -145,6 +147,26 @@ security boundary verification.
 - [Security Control Verification Summary](software-engineering/secure-application-architecture/Security-Control-Verification-Summary.pdf)
 
 ---
+
+## Faulty Logic Labs Engineering Portfolio
+
+The SarcasticGPS engineering portfolio documents independent
+mobile application development, secure cloud architecture,
+navigation safety, privacy, automated verification, and
+controlled release governance.
+
+These publications are based on Faulty Logic Labs engineering
+evidence and remain separate from PORT::ZERO documentation.
+
+- [Faulty Logic Labs Engineering Portfolio](software-engineering/faulty-logic-labs)
+- [DevSecOps and Software Quality Assurance - 5 publications](software-engineering/faulty-logic-labs/devsecops)
+- [Secure Application Architecture - 6 publications](software-engineering/faulty-logic-labs/secure-application-architecture)
+
+The publications describe historical engineering evidence and
+pre-release development, not production release certification.
+
+---
+
 
 ## Cybersecurity Research
 

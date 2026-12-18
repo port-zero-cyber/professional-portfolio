@@ -1,4 +1,4 @@
-﻿# SarcasticGPS
+# SarcasticGPS
 
 **Owner:** Faulty Logic Labs, LLC  
 **Role:** Founder and Product Architect  
@@ -54,7 +54,7 @@ safety, and controlled voice interactions over entertainment.
 | Destination search | Google Places |
 | Voice integration | ElevenLabs |
 | Automated testing | Jest, TypeScript checks |
-| Version control and CI | Git, GitHub, GitHub Actions |
+| Version control | Git, GitHub |
 | Development environments | Visual Studio Code, Xcode |
 
 The technology stack represents the development and integration
@@ -88,6 +88,9 @@ production readiness.
 ## Portfolio Evidence
 
 - [SarcasticGPS Technical Case Study](SarcasticGPS-Case-Study.pdf)
+- [Faulty Logic Labs DevSecOps](../../software-engineering/faulty-logic-labs/devsecops)
+- [Faulty Logic Labs Secure Application Architecture](../../software-engineering/faulty-logic-labs/secure-application-architecture)
+- [Official Product Showcase](https://github.com/FaultyLogicLabs/sarcasticgps-showcase)
 
 ## Product Information
 
