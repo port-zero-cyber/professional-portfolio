@@ -22,8 +22,8 @@ operational leadership, requirements engineering, secure
 software architecture, AI-assisted development, and
 structured software quality assurance.
 
-This portfolio contains 34 technical and educational PDF
-documents across ten published portfolio sections,
+This portfolio contains 35 technical and educational PDF
+documents across eleven published portfolio sections,
 supported by public research repositories, commercial
 software products, and professional publications.
 
@@ -31,6 +31,7 @@ software products, and professional publications.
 
 | Portfolio Section | Supporting Documents |
 |---|---:|
+| [4o11o - Independent Open-Source Project](featured-projects/4o11o) | 1 |
 | [Incident Response Plan Builder](featured-projects/incident-response-plan-builder) | 2 |
 | [Cyber Readiness Score](featured-projects/cyber-readiness-score) | 1 |
 | [SarcasticGPS](featured-projects/sarcasticgps) | 1 |
@@ -45,6 +46,23 @@ software products, and professional publications.
 ---
 
 ## Featured Software Products
+
+### 4o11o - Create. Scan. Share.
+
+**Classification:** Independent personal open-source project; not associated with either company  
+**Status:** v1.0.0 publicly released December 21, 2026
+
+A free, privacy-first digital contact card, landing-page, and QR code generator that supports standalone HTML, user-controlled publication, and local QR generation without an account or contact-data backend.
+
+Secure SDLC evidence: 67 mapped requirements, 14 mapped threats, 18/18 accepted release criteria, 77 native tests, 321 browser checks, and successful production deployment.
+
+**Supporting evidence:**
+
+- [13-page SDLC Project Portfolio (PDF)](featured-projects/4o11o/4o11o_v1.0.0_SDLC_Project_Portfolio.pdf)
+- [Independent Project Portfolio](featured-projects/4o11o)
+- [Open-Source Repository](https://github.com/port-zero-cyber/connect)
+- [Try the Free Builder](https://port-zero-cyber.github.io/connect/create/)
+- [Official v1.0.0 GitHub Release](https://github.com/port-zero-cyber/connect/releases/tag/v1.0.0)
 
 ### Incident Response Plan Builder (IRPB)
 
